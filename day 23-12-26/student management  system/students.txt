@@ -1,0 +1,3 @@
+adi2910,Aditya,21,aids,aiml,70%,445
+sub2505,subodh marathe,22,cse,full stack,90,500
+vid2709,vaidik,21,aids,fsd,80,480
